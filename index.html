@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIDRA PERFUME | سدرة للعطور</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header id="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#">SIDRA <span>PERFUME</span></a>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#collections">المجموعات</a></li>
+                <li><a href="#best-sellers">الأكثر مبيعاً</a></li>
+                <li><a href="#about">قصتنا</a></li>
+            </ul>
+            
+            <div class="nav-icons">
+                <a href="#" aria-label="Search"><i class="fas fa-search"></i></a>
+                <a href="#" aria-label="Account"><i class="far fa-user"></i></a>
+                <a href="#" aria-label="Cart"><i class="fas fa-shopping-bag"></i></a>
+            </div>
+            
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <video autoplay muted loop playsinline class="hero-bg">
+            <source src="mix_5.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content">
+            <h1 class="hero-logo">SIDRA</h1>
+            <h2 class="hero-title">عطرك... حكايتك</h2>
+            <p class="hero-subtitle">اكتشف مجموعة مختارة من أرقى العطور الشرقية والعالمية التي تعكس شخصيتك الفريدة وتزيدك تألقاً.</p>
+            <a href="#collections" class="btn btn-primary hero-btn">تسوّق الآن</a>
+        </div>
+    </section>
+
+    <!-- Features / Trust Section -->
+    <section class="features">
+        <div class="container features-grid">
+            <div class="feature-item">
+                <i class="fas fa-shipping-fast feature-icon"></i>
+                <h3 class="feature-title">توصيل سريع</h3>
+                <p class="feature-desc">توصيل آمن وسريع لجميع المحافظات</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-gem feature-icon"></i>
+                <h3 class="feature-title">أصالة مضمونة</h3>
+                <p class="feature-desc">منتجات أصلية ومضمونة 100%</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-undo feature-icon"></i>
+                <h3 class="feature-title">إرجاع سهل</h3>
+                <p class="feature-desc">سياسة إرجاع مرنة خلال 14 يوم</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-shield-alt feature-icon"></i>
+                <h3 class="feature-title">دفع آمن</h3>
+                <p class="feature-desc">خيارات دفع متعددة وآمنة بالكامل</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections (Bento Grid) -->
+    <section id="collections" class="collections">
+        <div class="container">
+            <h2>مجموعاتنا المتميزة</h2>
+            <div class="bento-grid">
+                <div class="bento-item">
+                    <img src="images/collection-pink.jpeg" alt="Pink Collection">
+                    <div class="bento-overlay">
+                        <h3 class="bento-title">مجموعة الأنوثة الطاغية</h3>
+                        <a href="#" class="bento-link">اكتشف المجموعة <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </div>
+                <div class="bento-item">
+                    <img src="images/product-noir.jpeg" alt="Noir Collection">
+                    <div class="bento-overlay">
+                        <h3 class="bento-title">الفخامة السوداء</h3>
+                        <a href="#" class="bento-link">تسوق الآن <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </div>
+                <div class="bento-item">
+                    <img src="images/product-amber.jpeg" alt="Amber Collection">
+                    <div class="bento-overlay">
+                        <h3 class="bento-title">دفء العنبر</h3>
+                        <a href="#" class="bento-link">تسوق الآن <i class="fas fa-arrow-left"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers (Carousel) -->
+    <section id="best-sellers" class="best-sellers">
+        <div class="container">
+            <h2>الأكثر مبيعاً ✨</h2>
+            
+            <div class="product-carousel" id="productCarousel">
+                
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-ysl.jpeg" alt="YSL Libre">
+                    </div>
+                    <div class="product-brand en-text">Yves Saint Laurent</div>
+                    <h3 class="product-title en-text">Libre Eau de Parfum</h3>
+                    <div class="product-price numbers">
+                        5,200 <span class="product-currency">ج.م</span>
+                    </div>
+                    <button class="add-to-cart-btn">أضف للسلة</button>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-chanel.jpeg" alt="Bleu de Chanel">
+                    </div>
+                    <div class="product-brand en-text">Chanel</div>
+                    <h3 class="product-title en-text">Bleu de Chanel</h3>
+                    <div class="product-price numbers">
+                        6,800 <span class="product-currency">ج.م</span>
+                    </div>
+                    <button class="add-to-cart-btn">أضف للسلة</button>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-bombshell.jpeg" alt="Victoria Secret Bombshell">
+                    </div>
+                    <div class="product-brand en-text">Victoria's Secret</div>
+                    <h3 class="product-title en-text">Bombshell</h3>
+                    <div class="product-price numbers">
+                        3,100 <span class="product-currency">ج.م</span>
+                    </div>
+                    <button class="add-to-cart-btn">أضف للسلة</button>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-blue.jpeg" alt="Blue Fresh">
+                    </div>
+                    <div class="product-brand en-text">SIDRA Collection</div>
+                    <h3 class="product-title">عطر نسيم البحر</h3>
+                    <div class="product-price numbers">
+                        1,450 <span class="product-currency">ج.م</span>
+                    </div>
+                    <button class="add-to-cart-btn">أضف للسلة</button>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-img-wrap">
+                        <img src="images/product-rose.jpeg" alt="Rose Elegance">
+                    </div>
+                    <div class="product-brand en-text">SIDRA Collection</div>
+                    <h3 class="product-title">عطر روز الفاخر</h3>
+                    <div class="product-price numbers">
+                        1,800 <span class="product-currency">ج.م</span>
+                    </div>
+                    <button class="add-to-cart-btn">أضف للسلة</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container about-content">
+            <div class="about-image">
+                <img src="images/owner.jpeg" alt="SIDRA Founder">
+            </div>
+            <div class="about-text">
+                <h2>حكاية سدرة</h2>
+                <p>بدأت رحلتنا من شغف عميق بالعطور وإيمان بأن لكل شخص بصمته العطرية الخاصة. في <strong>SIDRA PERFUME</strong>، نحن لا نبيع مجرد عطور، بل نقدم ذكريات ولحظات لا تُنسى معبأة في زجاجات أنيقة.</p>
+                <p>نحرص على انتقاء أرقى المكونات العطرية الشرقية ومزجها بلمسات عصرية لتناسب ذوقك الرفيع، بالإضافة لتوفير أشهر الماركات العالمية الأصلية بين يديك.</p>
+                <a href="#" class="btn btn-outline" style="margin-top: 20px;">تعرف علينا أكثر</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>قالوا عن سدرة</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="test-text">"أفضل تجربة شراء عطور أونلاين. التغليف فخم جداً والعطر ثابت بشكل لا يصدق. شكراً سدرة!"</p>
+                    <h4 class="test-name">- أحمد محمود</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="test-text">"مجموعة الأنوثة الطاغية غيرت نظرتي للعطور المحلية. رائحة تنافس البراندات العالمية بكل جدارة."</p>
+                    <h4 class="test-name">- سارة عبد الرحمن</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="test-text">"التوصيل كان سريع جداً، وخدمة العملاء في قمة الذوق والاحترافية. سأكرر التجربة بالتأكيد."</p>
+                    <h4 class="test-name">- محمد طارق</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>انضم لعائلة سدرة</h2>
+            <p>اشترك في نشرتنا البريدية لتصلك أحدث العروض الحصرية والإصدارات الجديدة قبل الجميع.</p>
+            <form class="newsletter-form">
+                <input type="email" class="newsletter-input" placeholder="أدخل بريدك الإلكتروني هنا..." required>
+                <button type="submit" class="btn btn-primary">اشترك الآن</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo en-text">SIDRA <span>PERFUME</span></div>
+                    <p class="footer-about">وجهتك الأولى للعطور الفاخرة. نمزج الأصالة الشرقية بالحداثة العالمية لنقدم لك تجربة عطرية لا تُنسى.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#collections">التسوق</a></li>
+                        <li><a href="#about">من نحن</a></li>
+                        <li><a href="#">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">خدمة العملاء</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">الأسئلة الشائعة</a></li>
+                        <li><a href="#">سياسة الاسترجاع</a></li>
+                        <li><a href="#">الشحن والتوصيل</a></li>
+                        <li><a href="#">الشروط والأحكام</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">تواصل معنا</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt" style="margin-left: 10px; color: var(--accent-gold);"></i> القاهرة، مصر</li>
+                        <li><i class="fas fa-phone" style="margin-left: 10px; color: var(--accent-gold);"></i> <span class="numbers">010 1234 5678</span></li>
+                        <li><i class="fas fa-envelope" style="margin-left: 10px; color: var(--accent-gold);"></i> info@sidraperfume.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span class="numbers">2026</span> SIDRA PERFUME. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/201012345678" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
